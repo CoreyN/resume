@@ -1,3 +1,5 @@
+"""Generate a LaTeX resume from YAML data and a Jinja2 template."""
+
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
