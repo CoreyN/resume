@@ -1,0 +1,37 @@
+	COREY NAPIER	coreyrnapier@gmail.com 
+
+EMPLOYMENT
+Software Developer	OverDrive, Inc	February 2020 – Present
+•	Library Circulation Engine: 
+•	Maintained, enhanced, and optimized a RESTful API for managing library circulations that averages over 350k requests per minute.
+•	Created a web portal and service to automate a manual process, which previously required over 20 hours of developer time per week.
+•	Created a Kafka based pipeline to process GDPR access and erasure requests.
+•	Containerized applications to be deployed to Kubernetes.
+•	Automated the provisioning of Azure infrastructure with Terraform. 
+Software Engineer II	AmTrust Financial Services	July 2017 – August 2019
+•	Web Applications: 
+•	Lead a team responsible for maintaining and enhancing two APIs and seven customer facing web applications, which are responsible for generating over $2 billion of premium annually.
+•	Helped business analysts write user stories and acceptance criteria.
+•	Implemented new features, such as:
+o	Support for quoting new insurance products
+o	New tiering engine for more efficiently pricing quotes
+o	Conversion of legacy jQuery frontends to SPAs
+•	Performed code reviews; enforced coding, architectural, and testing standards; and provided mentorship to junior developers.
+
+Software Engineer	Pepperl+Fuchs	August 2015 – July 2017
+•	Thin Client:  
+•	Worked as part of a team to fix bugs, implement new features, test, and create releases for a custom Windows distribution and shell replacement for industrial thin clients.
+•	Thin Client Management Studio:
+•	Lead development of a management studio for remotely configuring and monitoring activity on thin clients.
+•	Internal Applications: 
+•	Gathered requirements and developed web applications for internal department use.
+
+EDUCATION
+Dayton, OH	Wright State University	Spring 2016
+•	B.S. in Mathematics, Spring 2016. 
+
+LANGUAGES, TECHNOLOGIES, AND PRACTICES
+•	C#, ASP.NET, SQL, MongoDB, Kafka, RabbitMQ
+•	Azure, Docker, Git
+•	Microservices, REST, SOLID, DDD, TDD, Agile, Scrum
+

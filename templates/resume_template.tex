@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}       % set main text size
+\usepackage[letterpaper,                % set paper size to letterpaper. change to a4paper for resumes outside of North America
+top=0.5in,                          % specify top page margin
+bottom=0.5in,                       % specify bottom page margin
+left=0.5in,                         % specify left page margin
+right=0.5in]{geometry}              % specify right page margin
+                       
+\usepackage{XCharter}               % set font. comment this line out if you want to use the default LaTeX font Computer Modern
+\usepackage[T1]{fontenc}            % output encoding
+\usepackage[utf8]{inputenc}         % input encoding
+\usepackage{enumitem}               % enable lists for bullet points: itemize and \item
+\usepackage[hidelinks]{hyperref}    % format hyperlinks
+\usepackage{titlesec}               % enable section title customization
+\raggedright                        % disable text justification
+\pagestyle{empty}                   % disable page numbering
+
+% ensure PDF output will be all-Unicode and machine-readable
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% format section headings: bolding, size, white space above and below
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule\vspace{-6.5pt}]
+
+% format bullet points: size, white space above and below, white space between bullets
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+\setlist[itemize]{itemsep=-2pt, leftmargin=12pt, topsep=7pt} %%% Test various topsep values to fix vertical spacing errors
+
+% resume starts here
+\begin{document}
+
+% name
+\centerline{\Huge{<<name>>}}
+
+\vspace{5pt}
+
+% contact information
+\centerline{\href{mailto:<<email>>}{<<email>>}}
+
+\vspace{-10pt}
+
+% skills section
+\section*{Skills}
+<% for skill_category in skill_categories %>
+    \textbf{<<skill_category.category>>:} <<skill_category.skills | join(', ') | latex_escape>> \\
+<% endfor %>
+
+
+
+\section*{Experience}
+
+<% for experience in experiences %>
+  \textbf{<<experience.title>>,} {<<experience.company>>} -- <<experience.location>> \hfill <<experience.start_date>> -- <<experience.end_date>> \\
+  \vspace{-9pt}
+  \begin{itemize}
+  <% for bullet in experience.bullets %>
+      \item \textbf{<<bullet.title>>:} <<bullet.text>>
+  <% endfor %>
+  \end{itemize}
+<% endfor %>
+
+\vspace{-18.5pt}
+
+% education section
+\section*{Education}
+<% for ed in education %>
+  \textbf{<< ed.school_name >>} -- << ed.degree >> \hfill << ed.date >>
+<% endfor %>
+
+\end{document}

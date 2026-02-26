@@ -1,0 +1,93 @@
+name: Corey Napier
+email: coreyrnapier@gmail.com
+skill_categories:
+- category: dotnet
+  skills:
+    - C#
+    - ASP.NET
+    - SQL Server
+- category: python
+  skills:
+    - python
+    - postgresql
+- category: misc
+  skills:
+    - Azure
+    - Kafka
+    - Docker
+    - Git
+    - Microservices
+    - REST
+    - SOLID
+    - DDD
+    - TDD
+    - Agile
+    - Scrum
+
+
+education:
+    - school_name: Wright State University
+      degree: BS in Mathematics
+      date: Spring 2016
+
+experiences:
+- company: Aledade Inc.
+  title: Software Engineer
+  location: Remote
+  start_date: August 2024
+  end_date: Present
+  bullets:
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+- company: OverDrive, Inc
+  title: Software Developer
+  location: Cleveland, OH
+  start_date: February 2020
+  end_date: May 2024?
+  bullets:
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+- company: AmTrust Financial Services
+  title: Software Engineer
+  location: Cleveland, OH
+  start_date: August 2019
+  end_date: Future
+  bullets:
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+    - title: Foo
+      text: Did foo
+- company: Pepperl+Fuchs
+  title: Software Engineer
+  location: Cleveland, OH
+  start_date: August 2015
+  end_date: July 2017
+  bullets:
+    - title: Thin Client
+      text: Worked as part of a team to fix bugs, implement new features, test, and create releases for a custom Windows distribution and shell replacement for industrial thin clients.
+    - title: Thin Client Management Studio
+      text: Lead development of a management studio for remotely configuring and monitoring activity on thin clients.
+    - title: Internal Applications
+      text: Gathered requirements and developed web applications for internal department use.
