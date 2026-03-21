@@ -88,10 +88,10 @@ experiences:
     - title: Library Circulation Engine
       tags: [dotnet]
       sub_bullets:
-        - text: Maintained, enhanced, and optimized a RESTful API for managing library circulations that averages over 450k requests per minute.
-        - text: Created a web portal and service to automate a manual process, which previously required over 20 hours of developer time per week.
+        - text: Owned and optimized a RESTful API for managing library circulations serving 450k+ requests per minute.
+        - text: Built a web portal and service to automate library configuration workflows, eliminating 20+ hours of manual developer effort per week.
         - text: Created a Kafka based pipeline to process GDPR access and erasure requests.
-        - text: Containerized applications to be deployed to Kubernetes.
+        - text: Containerized services and migrated deployments to Kubernetes.
         - text: Automated the provisioning of Azure infrastructure with Terraform.
 - company: AmTrust Financial Services
   title: Software Engineer
@@ -102,10 +102,10 @@ experiences:
   bullets:
     - title: Web Applications
       sub_bullets:
-        - text: Lead a team responsible for maintaining and enhancing two APIs and seven customer facing web applications, which are responsible for generating over $2 billion of premium annually.
-        - text: Helped business analysts write user stories and acceptance criteria.
-        - text: "Implemented new features, such as: support for quoting new insurance products, a new tiering engine for more efficiently pricing quotes, and conversion of legacy jQuery frontends to SPAs."
-        - text: Performed code reviews; enforced coding, architectural, and testing standards; and provided mentorship to junior developers.
+        - text: Led a team owning two APIs and seven customer-facing web applications generating $2B+ in annual premium.
+        - text: Collaborated with business analysts to define user stories and acceptance criteria.
+        - text: "Designed and implemented a tiering engine for more efficient quote pricing; added support for new insurance products; and modernized legacy jQuery frontends to SPAs."
+        - text: Conducted code reviews, enforced coding and architectural standards, and mentored junior developers.
 - company: Pepperl+Fuchs
   title: Software Engineer
   location: Cleveland, OH
@@ -114,10 +114,10 @@ experiences:
   tags: [dotnet]
   bullets:
     - title: Thin Client
-      text: Worked as part of a team to fix bugs, implement new features, test, and create releases for a custom Windows distribution and shell replacement for industrial thin clients.
+      text: Developed features, resolved defects, and managed releases for a custom Windows distribution and shell replacement for industrial thin clients.
       tags: [dotnet]
     - title: Thin Client Management Studio
-      text: Lead development of a management studio for remotely configuring and monitoring activity on thin clients.
+      text: Led development of a management studio for remotely configuring and monitoring activity on thin clients.
       tags: [dotnet]
     - title: Internal Applications
-      text: Gathered requirements and developed web applications for internal department use.
+      text: Gathered requirements from stakeholders and built internal web applications to streamline department workflows.
