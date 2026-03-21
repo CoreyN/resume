@@ -12,31 +12,43 @@ profiles:
     variant: brief
 
 skill_categories:
-- category: dotnet
-  tags: [dotnet]
+- category: Languages & Frameworks
+  tags: [general]
   skills:
     - C#
     - ASP.NET
-    - SQL Server
-- category: python
-  tags: [python]
+    - Python
+    - JavaScript
+    - React
+- category: Data
+  tags: [general]
   skills:
-    - python
-    - postgresql
-- category: misc
+    - SQL Server
+    - PostgreSQL
+    - dbt
+    - Apache Airflow
+    - Databricks
+    - Kafka
+- category: Cloud & Infrastructure
   tags: [general]
   skills:
     - Azure
-    - Kafka
     - Docker
-    - Git
-    - Microservices
+- category: Practices & Patterns
+  tags: [general]
+  skills:
     - REST
-    - SOLID
+    - Microservices
     - DDD
+    - SOLID
     - TDD
     - Agile
     - Scrum
+- category: Tools
+  tags: [general]
+  skills:
+    - Git
+    - Agentic Coding with Claude Code
 
 
 education:
