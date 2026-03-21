@@ -64,20 +64,11 @@ experiences:
   end_date: Present
   tags: [python, backend]
   bullets:
-    - title: Foo
-      text: Did foo
+    - title: Diagnosis Recommendation Engine
       tags: [python]
-      variants:
-        brief: Did foo briefly
-        detailed: Did foo in great detail with metrics
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
+      sub_bullets:
+        - text: Built a Databricks ingestion pipeline to augment diagnosis recommendations with third-party payer data.
+        - text: Integrated Statsig experimentation into the pipeline to enable A/B testing of ML models across practices.
 - company: OverDrive, Inc
   title: Software Developer
   location: Cleveland, OH
