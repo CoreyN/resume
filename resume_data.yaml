@@ -1,16 +1,30 @@
 name: Corey Napier
 email: coreyrnapier@gmail.com
+
+profiles:
+  default:
+    include_all: true
+  dotnet:
+    tags: [dotnet, backend, general]
+    variant: detailed
+  python:
+    tags: [python, backend, general]
+    variant: brief
+
 skill_categories:
 - category: dotnet
+  tags: [dotnet]
   skills:
     - C#
     - ASP.NET
     - SQL Server
 - category: python
+  tags: [python]
   skills:
     - python
     - postgresql
 - category: misc
+  tags: [general]
   skills:
     - Azure
     - Kafka
@@ -36,9 +50,14 @@ experiences:
   location: Remote
   start_date: August 2024
   end_date: Present
+  tags: [python, backend]
   bullets:
     - title: Foo
       text: Did foo
+      tags: [python]
+      variants:
+        brief: Did foo briefly
+        detailed: Did foo in great detail with metrics
     - title: Foo
       text: Did foo
     - title: Foo
@@ -51,43 +70,42 @@ experiences:
   title: Software Developer
   location: Cleveland, OH
   start_date: February 2020
-  end_date: May 2024?
+  end_date: May 2024
+  tags: [dotnet, backend]
   bullets:
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
+    - title: Library Circulation Engine
+      tags: [dotnet]
+      sub_bullets:
+        - text: Maintained, enhanced, and optimized a RESTful API for managing library circulations that averages over 450k requests per minute.
+        - text: Created a web portal and service to automate a manual process, which previously required over 20 hours of developer time per week.
+        - text: Created a Kafka based pipeline to process GDPR access and erasure requests.
+        - text: Containerized applications to be deployed to Kubernetes.
+        - text: Automated the provisioning of Azure infrastructure with Terraform.
 - company: AmTrust Financial Services
   title: Software Engineer
   location: Cleveland, OH
-  start_date: August 2019
-  end_date: Future
+  start_date: July 2017
+  end_date: August 2019
+  tags: [dotnet, backend]
   bullets:
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
-    - title: Foo
-      text: Did foo
+    - title: Web Applications
+      sub_bullets:
+        - text: Lead a team responsible for maintaining and enhancing two APIs and seven customer facing web applications, which are responsible for generating over $2 billion of premium annually.
+        - text: Helped business analysts write user stories and acceptance criteria.
+        - text: "Implemented new features, such as: support for quoting new insurance products, a new tiering engine for more efficiently pricing quotes, and conversion of legacy jQuery frontends to SPAs."
+        - text: Performed code reviews; enforced coding, architectural, and testing standards; and provided mentorship to junior developers.
 - company: Pepperl+Fuchs
   title: Software Engineer
   location: Cleveland, OH
   start_date: August 2015
   end_date: July 2017
+  tags: [dotnet]
   bullets:
     - title: Thin Client
       text: Worked as part of a team to fix bugs, implement new features, test, and create releases for a custom Windows distribution and shell replacement for industrial thin clients.
+      tags: [dotnet]
     - title: Thin Client Management Studio
       text: Lead development of a management studio for remotely configuring and monitoring activity on thin clients.
+      tags: [dotnet]
     - title: Internal Applications
       text: Gathered requirements and developed web applications for internal department use.
