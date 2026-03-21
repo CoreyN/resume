@@ -81,7 +81,7 @@ experiences:
       sub_bullets:
         - text: Owned and optimized a RESTful API for managing library circulations serving 450k+ requests per minute.
         - text: Built a web portal and service to automate library configuration workflows, eliminating 20+ hours of manual developer effort per week.
-        - text: Created a Kafka based pipeline to process GDPR access and erasure requests.
+        - text: Created a Kafka-based pipeline to process GDPR access and erasure requests.
         - text: Containerized services and migrated deployments to Kubernetes.
         - text: Automated the provisioning of Azure infrastructure with Terraform.
 - company: AmTrust Financial Services
@@ -95,7 +95,7 @@ experiences:
       sub_bullets:
         - text: Led a team owning two APIs and seven customer-facing web applications generating $2B+ in annual premium.
         - text: Collaborated with business analysts to define user stories and acceptance criteria.
-        - text: "Designed and implemented a tiering engine for more efficient quote pricing; added support for new insurance products; and modernized legacy jQuery frontends to SPAs."
+        - text: "Designed and implemented a tiering engine for more efficient quote pricing; added support for new insurance products; and modernized legacy jQuery front ends to SPAs."
         - text: Conducted code reviews, enforced coding and architectural standards, and mentored junior developers.
 - company: Pepperl+Fuchs
   title: Software Engineer
